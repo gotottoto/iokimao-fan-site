@@ -48,7 +48,27 @@ body,body *:not(svg):not(path){font-family:"Zen Maru Gothic","Hiragino Maru Goth
 #back-to-top:focus-visible{outline:3px solid #159fc1;outline-offset:3px}
 @media(max-width:600px){#back-to-top{right:14px;bottom:14px;width:44px;height:44px}}
 </style>
-<style id="video-archive-style">.video-archive{list-style:none;margin:0;padding:0;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}.video-archive li{display:grid;grid-template-columns:100px 100px minmax(0,1fr);gap:14px;align-items:start;padding:15px 18px;border-bottom:1px solid var(--line);font-size:12px}.video-archive li:last-child{border-bottom:0}.video-archive time{color:var(--blue);font:11px Arial,sans-serif;padding-top:2px}.video-archive b{font-weight:600;color:var(--cyan)}.video-archive p{font-size:11px;color:var(--muted);line-height:1.7;margin:5px 0 0}@media(max-width:520px){.video-archive li{grid-template-columns:1fr;gap:4px}}</style></head><body><div class="wrap">
+<style id="video-archive-style">.video-archive{list-style:none;margin:0;padding:0;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}.video-archive li{display:grid;grid-template-columns:100px 100px minmax(0,1fr);gap:14px;align-items:start;padding:15px 18px;border-bottom:1px solid var(--line);font-size:12px}.video-archive li:last-child{border-bottom:0}.video-archive time{color:var(--blue);font:11px Arial,sans-serif;padding-top:2px}.video-archive b{font-weight:600;color:var(--cyan)}.video-archive p{font-size:11px;color:var(--muted);line-height:1.7;margin:5px 0 0}@media(max-width:520px){.video-archive li{grid-template-columns:1fr;gap:4px}}</style><style id="news-ui-unify">
+/* NEWS-UI-UNIFY: NEWSタブのUIを基準に統一 (2026-12-11) */
+body{letter-spacing:.035em}
+header{height:88px;grid-template-columns:240px 1fr auto;gap:20px;padding:0 4%}
+.logo .script{font-size:30px}.logo small{letter-spacing:.23em;margin:5px 0 0 25px}
+main{padding:0 4%}
+.notice{font-size:12px;line-height:1.9;padding:15px;background:#f2fbff;border:1px solid var(--line);margin:0 0 14px;color:#4b7089}
+footer{padding:22px 4%;font-size:10px;line-height:1.8}
+@media(max-width:800px){header{height:auto;grid-template-columns:1fr auto;padding:15px 5%;gap:12px}main{padding:0 5%}}
+
+.hero{padding:38px 0 24px;border-bottom:1px solid var(--line);margin-bottom:20px}
+.hero .eyebrow{letter-spacing:.24em;margin-bottom:10px}
+.hero h1{font-size:32px;letter-spacing:.12em;font-weight:500;margin:0 0 8px}
+.hero p{font-size:12px;line-height:1.8;color:var(--muted);margin:0}
+.video-section h2{font-size:18px;font-weight:500;letter-spacing:.15em}
+.video-grid{gap:10px}
+.video-card{border:1px solid var(--line);border-radius:12px;background:#fff}
+.video-card:hover{border-color:var(--cyan);box-shadow:0 5px 18px #168fd01a;transform:translateY(-2px)}
+@media(max-width:800px){.hero h1{font-size:27px}}
+</style>
+</head><body><div class="wrap">
 <header><a class="logo" href="index.html"><b>Mao Ioki</b><small>UNOFFICIAL FAN SITE</small></a>
 <nav><a class="" href="index.html">HOME</a><a class="" href="news.html">NEWS</a><a class="" href="profile.html">PROFILE</a><a class="" href="schedule.html">SCHEDULE</a><a class="" href="events.html">LIVE / EVENTS</a><a class="" href="tv.html">TV</a><a class="" href="nokichuu.html">乃木坂工事中</a><a class="" href="magazine.html">MAGAZINE</a><a class="" href="radio.html">RADIO</a><a class="" href="web.html">WEB / DRAMA</a><a class="active" href="videos.html">VIDEOS</a><a class="" href="blog.html">BLOG</a></nav></header>
 <main><section class="hero"><div class="eyebrow">YOUTUBE / MUSIC VIDEO / STREAMING</div><h1>VIDEOS</h1><p>乃木坂工事中の最新公開回、五百城茉央がセンターを務めた楽曲のMV、個人出演動画、乃木坂逃避行をまとめたページ。</p></section>
@@ -106,4 +126,11 @@ body,body *:not(svg):not(path){font-family:"Zen Maru Gothic","Hiragino Maru Goth
 })();
 </script>
 <script id="site-pagination">(function(){const LIMIT=20,states=new WeakMap(),css=document.createElement("style");css.textContent=".site-pagination{display:flex;align-items:center;justify-content:center;gap:14px;margin:26px auto 12px;flex-wrap:wrap}.site-pagination button{border:1px solid #b9dfe9;border-radius:999px;background:#fff;color:#168eaa;padding:9px 18px;font:inherit;cursor:pointer;min-width:82px}.site-pagination button:disabled{opacity:.35;cursor:not-allowed}.site-pagination span{font-size:13px;color:var(--muted,#687985);font-variant-numeric:tabular-nums}.site-pagination button:not(:disabled):hover{background:#eaf8fb;border-color:#159fc1}";document.head.appendChild(css);function eligible(el){if(el.closest("header,nav,footer,.tools,.pagination"))return false;const a=[...el.children].filter(x=>!x.classList.contains("site-pagination"));if(a.length<=LIMIT)return false;const cards=a.filter(x=>/^(LI|A|ARTICLE)$/.test(x.tagName)||/(entry|post|card|item|video|tile|episode|record)/i.test(typeof x.className==="string"?x.className:""));return cards.length>=LIMIT&&cards.length/a.length>=.8;}function draw(el){const items=[...el.children].filter(x=>!x.classList.contains("site-pagination"));let s=states.get(el);if(!s){s={items:[],page:0,nav:null,lastPage:-1,lastPages:-1};states.set(el,s);}if(items.length!==s.items.length||items.some((x,i)=>x!==s.items[i])){s.items=items;s.page=0;s.lastPage=-1;}const pages=Math.max(1,Math.ceil(items.length/LIMIT));s.page=Math.min(s.page,pages-1);items.forEach((x,i)=>x.style.display=i>=s.page*LIMIT&&i<(s.page+1)*LIMIT?"":"none");if(items.length<=LIMIT){if(s.nav){s.nav.remove();s.nav=null;}s.lastPage=-1;s.lastPages=-1;return;}if(!s.nav){const nav=document.createElement("div");nav.className="site-pagination";nav.setAttribute("aria-label","ページ切り替え");const prev=document.createElement("button"),label=document.createElement("span"),next=document.createElement("button");prev.type=next.type="button";prev.textContent="前へ";next.textContent="次へ";prev.addEventListener("click",()=>{s.page=Math.max(0,s.page-1);draw(el);el.scrollIntoView({behavior:"smooth",block:"start"});});next.addEventListener("click",()=>{s.page=Math.min(pages-1,s.page+1);draw(el);el.scrollIntoView({behavior:"smooth",block:"start"});});nav.append(prev,label,next);el.insertAdjacentElement("afterend",nav);s.nav=nav;s.prev=prev;s.label=label;s.next=next;}if(s.lastPage!==s.page||s.lastPages!==pages){s.prev.disabled=s.page===0;s.next.disabled=s.page>=pages-1;s.label.textContent=(s.page+1)+" / "+pages+" ページ（全"+items.length+"件）";s.lastPage=s.page;s.lastPages=pages;}}function scan(){document.querySelectorAll("main *").forEach(el=>{if(eligible(el))draw(el);});}scan();const main=document.querySelector("main");if(main)new MutationObserver(scan).observe(main,{childList:true,subtree:true});})();</script>
+<script id="news-ui-unify-js">
+/* NEWS-UI-UNIFY: 件数表示をNEWSと同じ形にする */
+(function(){var hero=document.querySelector('.hero');if(!hero||document.querySelector('#news-count'))return;
+var c=document.createElement('p');c.className='notice';c.id='news-count';
+c.textContent='全'+document.querySelectorAll('.video-card').length+'件（新しい順・20件ごとに表示）';
+hero.insertAdjacentElement('afterend',c);})();
+</script>
 </body></html>

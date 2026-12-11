@@ -48,6 +48,44 @@ body,body *:not(svg):not(path){font-family:"Zen Maru Gothic","Hiragino Maru Goth
 #back-to-top:focus-visible{outline:3px solid #159fc1;outline-offset:3px}
 @media(max-width:600px){#back-to-top{right:14px;bottom:14px;width:44px;height:44px}}
 </style>
+<style id="news-ui-unify">
+/* NEWS-UI-UNIFY: NEWSタブのUIを基準に他一覧タブを統一 (2026-12-11) */
+body{letter-spacing:.035em}
+header{height:88px;grid-template-columns:240px 1fr auto;gap:20px;padding:0 4%}
+.logo .script{font-size:30px}.logo small{letter-spacing:.23em;margin:5px 0 0 25px}
+main{padding:0 4%}
+.page-title{padding:38px 0 24px;margin-bottom:20px}
+.page-title .eyebrow{letter-spacing:.24em;margin-bottom:10px}
+.page-title h1{font-size:32px;letter-spacing:.12em;margin:0 0 8px}
+.tools{display:flex;gap:9px;margin:18px 0}
+.tools input,.tools select{padding:12px;border:1px solid var(--line);background:#fff;color:var(--ink);font:13px Arial,sans-serif}
+.tools input{flex:1;min-width:0}.tools select{min-width:150px}
+.years{display:flex;gap:18px;flex-wrap:wrap;margin:15px 0}
+.years button,.filters button{border:1px solid var(--line);background:#fff;padding:8px 13px;color:var(--ink);cursor:pointer;font-size:11px}
+.years button.active,.filters button.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+.filters{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:16px}
+.notice{font-size:12px;line-height:1.9;padding:15px;background:#f2fbff;border:1px solid var(--line);margin:0 0 14px;color:#4b7089}
+.entries{grid-template-columns:1fr;gap:8px;margin-bottom:35px}
+.entry{display:grid;grid-template-columns:118px 1fr;column-gap:16px;align-items:start;border:1px solid var(--line);border-radius:12px;padding:13px 16px;background:#fff}
+.entry:hover{border-color:var(--cyan);box-shadow:0 5px 18px #168fd01a;transform:translateY(-2px)}
+.entry-top{flex-direction:column;gap:5px;padding-top:2px;color:var(--blue);font:11px Arial,sans-serif}
+.entry-top span:last-child{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:2px 8px;background:#f4fbff;color:var(--blue);width:fit-content}
+.entry>h2,.entry>p,.entry>.entry-foot{grid-column:2}
+.entry h2{margin:0 0 4px;font-size:15px;font-weight:500;line-height:1.55}
+.entry p{margin:0 0 6px;font-size:12px;line-height:1.8;color:var(--muted)}
+.entry-foot{border-top:0;padding-top:0;display:flex;justify-content:space-between;gap:8px;font:10px Arial,sans-serif;color:var(--muted)}
+.schedule-list{list-style:none;padding:0;margin:0 0 35px;display:grid;gap:8px}
+.schedule-list li{display:grid;grid-template-columns:118px 1fr;column-gap:16px;align-items:start;border:1px solid var(--line);border-radius:12px;padding:13px 16px;background:#fff;font-size:12px;transition:.15s}
+.schedule-list li:hover{border-color:var(--cyan);box-shadow:0 5px 18px #168fd01a;transform:translateY(-2px)}
+.schedule-list li:not(:has(time)){grid-template-columns:1fr}
+.schedule-list time{grid-column:1;grid-row:1;color:var(--blue);font:11px Arial,sans-serif;padding-top:2px}
+.schedule-list li b{grid-column:1;grid-row:2;justify-self:start;display:inline-block;border:1px solid var(--line);border-radius:999px;padding:2px 8px;background:#f4fbff;color:var(--blue);font:11px Arial,sans-serif;font-weight:400;width:fit-content;max-width:100%}
+.schedule-list li>:last-child{grid-column:2;grid-row:1/span 2;font-size:15px;line-height:1.55}
+.schedule-list li>:last-child span{font-size:11px;color:var(--muted)}
+footer{padding:22px 4%;font-size:10px;line-height:1.8}
+@media(max-width:800px){header{height:auto;grid-template-columns:1fr auto;padding:15px 5%;gap:12px}main{padding:0 5%}.entries{grid-template-columns:1fr}.tools{flex-direction:column}.tools select{width:100%}.page-title h1{font-size:27px}}
+@media(max-width:600px){.entry{grid-template-columns:86px 1fr;column-gap:11px;padding:12px}.entry h2{font-size:14px}.schedule-list li{grid-template-columns:86px 1fr;column-gap:11px;padding:12px}.schedule-list li>:last-child{font-size:14px}}
+</style>
 </head><body><div class="wrap"><header><a class="logo" href="index.html"><span class="script">Mao Ioki</span><small>UNOFFICIAL FAN SITE</small></a><nav><a class="" href="index.html">HOME</a><a class="" href="news.html">NEWS</a><a class="" href="profile.html">PROFILE</a><a class="" href="schedule.html">SCHEDULE</a><a class="" href="events.html">LIVE / EVENTS</a><a class="" href="tv.html">TV</a><a class="active" href="nokichuu.html">乃木坂工事中</a><a class="" href="magazine.html">MAGAZINE</a><a class="" href="radio.html">RADIO</a><a class="" href="web.html">WEB / DRAMA</a><a class="" href="videos.html">VIDEOS</a><a class="" href="blog.html">BLOG</a></nav><div class="social"><a href="https://x.com/nogizaka46" target="_blank" rel="noopener">𝕏</a><a class="instagram-icon" aria-label="五百城茉央 公式Instagram" href="https://www.instagram.com/mao.ioki.official/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a></div></header><main>
 <section class="page-title"><div class="eyebrow">NOGIZAKA KOJICHU / ARCHIVE</div><h1>乃木坂工事中 アーカイブ</h1><p>「5期生PR大作戦①」から最新回まで、放送回を順次まとめるアーカイブです。出演の有無にかかわらず番組の放送回を掲載します。</p></section>
 <section class="playlist-callout" aria-label="乃木坂工事中 YouTube再生リスト"><div><div class="eyebrow">OFFICIAL YOUTUBE PLAYLIST</div><h2>乃木坂工事中 公式配信まとめ</h2><p>公開されている動画は、こちらの再生リストからまとめて確認できます。</p></div><a href="https://youtube.com/playlist?list=PL-tVKL3zVywYxyhm2uXmweN2ykt1HjwCQ" target="_blank" rel="noopener noreferrer">YouTube再生リストを開く ↗</a></section>
@@ -95,4 +133,40 @@ fetch("./data/tv_episodes.json?v=20261211-1").then(r=>{if(!r.ok)throw new Error(
 })();
 </script>
 <script id="site-pagination">(function(){const LIMIT=20,states=new WeakMap(),css=document.createElement("style");css.textContent=".site-pagination{display:flex;align-items:center;justify-content:center;gap:14px;margin:26px auto 12px;flex-wrap:wrap}.site-pagination button{border:1px solid #b9dfe9;border-radius:999px;background:#fff;color:#168eaa;padding:9px 18px;font:inherit;cursor:pointer;min-width:82px}.site-pagination button:disabled{opacity:.35;cursor:not-allowed}.site-pagination span{font-size:13px;color:var(--muted,#687985);font-variant-numeric:tabular-nums}.site-pagination button:not(:disabled):hover{background:#eaf8fb;border-color:#159fc1}";document.head.appendChild(css);function eligible(el){if(el.closest("header,nav,footer,.tools,.pagination"))return false;const a=[...el.children].filter(x=>!x.classList.contains("site-pagination"));if(a.length<=LIMIT)return false;const cards=a.filter(x=>/^(LI|A|ARTICLE)$/.test(x.tagName)||/(entry|post|card|item|video|tile|episode|record)/i.test(typeof x.className==="string"?x.className:""));return cards.length>=LIMIT&&cards.length/a.length>=.8;}function draw(el){const items=[...el.children].filter(x=>!x.classList.contains("site-pagination"));let s=states.get(el);if(!s){s={items:[],page:0,nav:null,lastPage:-1,lastPages:-1};states.set(el,s);}if(items.length!==s.items.length||items.some((x,i)=>x!==s.items[i])){s.items=items;s.page=0;s.lastPage=-1;}const pages=Math.max(1,Math.ceil(items.length/LIMIT));s.page=Math.min(s.page,pages-1);items.forEach((x,i)=>x.style.display=i>=s.page*LIMIT&&i<(s.page+1)*LIMIT?"":"none");if(items.length<=LIMIT){if(s.nav){s.nav.remove();s.nav=null;}s.lastPage=-1;s.lastPages=-1;return;}if(!s.nav){const nav=document.createElement("div");nav.className="site-pagination";nav.setAttribute("aria-label","ページ切り替え");const prev=document.createElement("button"),label=document.createElement("span"),next=document.createElement("button");prev.type=next.type="button";prev.textContent="前へ";next.textContent="次へ";prev.addEventListener("click",()=>{s.page=Math.max(0,s.page-1);draw(el);el.scrollIntoView({behavior:"smooth",block:"start"});});next.addEventListener("click",()=>{s.page=Math.min(pages-1,s.page+1);draw(el);el.scrollIntoView({behavior:"smooth",block:"start"});});nav.append(prev,label,next);el.insertAdjacentElement("afterend",nav);s.nav=nav;s.prev=prev;s.label=label;s.next=next;}if(s.lastPage!==s.page||s.lastPages!==pages){s.prev.disabled=s.page===0;s.next.disabled=s.page>=pages-1;s.label.textContent=(s.page+1)+" / "+pages+" ページ（全"+items.length+"件）";s.lastPage=s.page;s.lastPages=pages;}}function scan(){document.querySelectorAll("main *").forEach(el=>{if(eligible(el))draw(el);});}scan();const main=document.querySelector("main");if(main)new MutationObserver(scan).observe(main,{childList:true,subtree:true});})();</script>
+<script id="news-ui-unify-js">
+/* NEWS-UI-UNIFY: 年ボタン・件数表示をNEWSと同じ形にする */
+(function(){
+ var tools=document.querySelector('.tools');
+ var list=document.querySelector('#list')||document.querySelector('#entries');
+ if(!tools||!list)return;
+ var anchor=tools;
+ var yearSel=document.querySelector('#yearFilter');
+ if(yearSel&&!document.querySelector('.years')){
+   var years=document.createElement('div');years.className='years';
+   Array.prototype.forEach.call(yearSel.options,function(o){
+     var b=document.createElement('button');b.type='button';b.dataset.year=o.value;
+     b.textContent=o.value?o.value:'すべて';
+     if(o.value===yearSel.value)b.classList.add('active');
+     b.onclick=function(){yearSel.value=o.value;yearSel.dispatchEvent(new Event('change',{bubbles:true}));};
+     years.appendChild(b);
+   });
+   tools.insertAdjacentElement('afterend',years);anchor=years;
+   yearSel.style.display='none';
+   yearSel.addEventListener('change',function(){
+     years.querySelectorAll('button').forEach(function(b){b.classList.toggle('active',b.dataset.year===yearSel.value);});
+   });
+ }else if(document.querySelector('.years')){anchor=document.querySelector('.years');}
+ if(!document.querySelector('#news-count')){
+   var count=document.createElement('p');count.className='notice';count.id='news-count';
+   anchor.insertAdjacentElement('afterend',count);
+   var update=function(){
+     var n=Array.prototype.filter.call(list.children,function(el){
+       return el.tagName==='LI'?!!el.querySelector('time'):el.classList.contains('entry');
+     }).length;
+     count.textContent='全'+n+'件（新しい順・20件ごとに表示）';
+   };
+   new MutationObserver(update).observe(list,{childList:true});update();
+ }
+})();
+</script>
 </body></html>

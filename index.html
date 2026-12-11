@@ -100,7 +100,7 @@ body,body *:not(svg):not(path){font-family:"Zen Maru Gothic","Hiragino Maru Goth
 <section class="profile-facts"><div class="fact"><small>JOINED</small><strong>2022年2月加入</strong></div><div class="fact"><small>GROUP</small><strong>乃木坂46・5期生</strong></div><div class="fact"><small>NAME</small><strong>五百城 茉央（いおき まお）</strong></div><div class="fact"><small>CYALUME COLOR</small><strong>サイリウムカラー</strong><div class="swatches" style="margin-top:8px"><i class="swatch" style="background:#40c9c8"></i><i class="swatch" style="background:#2585df"></i><span style="font-size:12px">ターコイズ × 青</span></div></div></section>
 <section class="page-links"><h2>CONTENTS <span style="color:var(--cyan)">•</span></h2><p>知りたい情報のページを選んでね。</p><div class="grid">
 <a class="tile" href="profile.html"><small>01 / PROFILE</small><strong>プロフィール</strong><span>基本情報・経歴</span><span class="arrow">→</span></a>
-<a class="tile" href="news.html"><small>02 / NEWS</small><strong>ニュース</strong><span>ビジュアル公開・チケット先行・応募開始</span><span class="arrow">→</span></a>
+<a class="tile" href="news.html"><small>02 / NEWS</small><strong>ニュース</strong><span>ビジュアル公開・チケット先行・ミーグリ</span><span class="arrow">→</span></a>
 <a class="tile" href="schedule.html"><small>03 / SCHEDULE</small><strong>スケジュール</strong><span>放送日・発売日・イベント</span><span class="arrow">→</span></a>
 <a class="tile" href="tv.html"><small>04 / TV</small><strong>テレビ出演</strong><span>番組名・出演日で検索</span><span class="arrow">→</span></a>
 <a class="tile" href="magazine.html"><small>05 / MAGAZINE</small><strong>雑誌・写真集・書籍</strong><span>出版社・媒体・号数で検索</span><span class="arrow">→</span></a>
@@ -154,7 +154,7 @@ body,body *:not(svg):not(path){font-family:"Zen Maru Gothic","Hiragino Maru Goth
   const all=Array.isArray(items)?items:[];
   // HOME直近とNEW INFORMATIONは、SCHEDULE・各ジャンルと同じdata.jsonから描画する。
   // 新着はdata.jsonへ auto_added:true（速報はbreaking:true）とdetected_at付きで追加すること。
-  // NEWS（些細な告知）は category:"ニュース"、news_category:"チケット|ビジュアル|応募|告知"、template:"news" で追加する。直近のお仕事には出ず、NEWSページと速報（detected_at到来後）に出る。リンクはその内容の公式ページにすること。
+  // NEWS（些細な告知）は category:"ニュース"、news_category:"チケット|ミーグリ|ビジュアル|告知"、template:"news" で追加する。直近のお仕事には出ず、NEWSページと速報（detected_at到来後）に出る。リンクはその内容の公式ページにすること。
   const mini=document.getElementById("home-schedule-items");
   if(mini){
    const latest=all.filter(e=>e&&e.date&&e.url&&e.title&&!/ブログ|情報源|ニュース/.test(e.category||"")&&e.template!=="news").sort((a,b)=>(b.date||"").localeCompare(a.date||"")||(b.detected_at||"").localeCompare(a.detected_at||"")).slice(0,5);
