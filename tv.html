@@ -106,7 +106,7 @@ footer{padding:22px 4%;font-size:10px;line-height:1.8}
 
 render();
 /* TVタブに乃木坂工事中は出さない（工事中タブのみ）。工事延長中SPは配信イベントのためTVには入れずSCHEDULE/EVENTS側。 */
-fetch("data.json?v=20261211-ui3").then(r=>{if(!r.ok)throw new Error("data.json unavailable");return r.json()}).then(items=>{
+fetch("data.json?v=20261211-ui4").then(r=>{if(!r.ok)throw new Error("data.json unavailable");return r.json()}).then(items=>{
  const performanceTerms=/歌謡祭|Mステ|ミュージックステーション|CDTV|Venue101|ベストヒット|楽曲披露/i;
  const extra=(Array.isArray(items)?items:[]).filter(e=>e&&e.auto_added===true&&(e.category||"").includes("テレビ")&&!(e.title||"").includes("乃木坂工事中")).map(e=>({...e,category:performanceTerms.test(e.title||"")&&!/インタビュー|コメント出演|VTR出演/.test((e.title||"")+" "+(e.detail||""))?"楽曲披露":"テレビ"}));
  const key=e=>{const u=String(e.url||"").split("?")[0];return (u.endsWith("/")?u.slice(0,-1):u)||[e.date||"",e.title||""].join("|")};
