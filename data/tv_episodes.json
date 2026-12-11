@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-13",
+    "category": "レギュラー",
+    "episode": 594,
+    "title": "#594 カルタにしたい瞬間GP！",
+    "detail": "12月13日深夜24:15放送予定。公式ニュースの次回予告へ。",
+    "url": "https://www.nogizaka46.com/s/n46/news/detail/102468",
+    "source_url": "https://www.nogizaka46.com/s/n46/news/detail/102468",
+    "status": "verified_official_broadcaster",
+    "title_status": "official_news_verified",
+    "link_status": "verified_official_news"
+  },
+  {
     "date": "2026-12-06",
     "category": "レギュラー",
     "episode": 593,
@@ -9,6 +21,30 @@
     "source_url": "https://youtu.be/ZpvtHpbLJkQ",
     "status": "verified_official_youtube",
     "title_status": "homepage_verified",
+    "link_status": "verified_official_youtube"
+  },
+  {
+    "date": "2026-11-29",
+    "category": "レギュラー",
+    "episode": 592,
+    "title": "#592 43rdシングルヒット祈願 完全版",
+    "detail": "公式YouTube「乃木坂配信中」の個別動画へ。",
+    "url": "https://youtu.be/rdJ4kjHWZco",
+    "source_url": "https://www.nogizaka46.com/s/n46/news/detail/102457",
+    "status": "verified_official_youtube",
+    "title_status": "official_news_verified",
+    "link_status": "verified_official_youtube"
+  },
+  {
+    "date": "2026-11-22",
+    "category": "レギュラー",
+    "episode": 591,
+    "title": "#591 揚げたらうまいもん選手権 後編",
+    "detail": "公式YouTube「乃木坂配信中」の個別動画へ。",
+    "url": "https://youtu.be/Jk--UkyfB7I",
+    "source_url": "https://www.nogizaka46.com/s/n46/news/detail/102435",
+    "status": "verified_official_youtube",
+    "title_status": "official_news_verified",
     "link_status": "verified_official_youtube"
   },
   {
