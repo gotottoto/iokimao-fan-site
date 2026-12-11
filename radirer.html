@@ -215,4 +215,31 @@ footer{border-top:1px solid var(--line)!important;padding:22px 4%!important;back
 @media(max-width:800px){header{grid-template-columns:1fr auto!important;padding:15px 5%!important;gap:12px!important}header nav{grid-column:1/-1!important;justify-content:flex-start!important;gap:15px!important}main{padding:0 5% 40px!important}.page-title h1,main>h1{font-size:27px!important}.tools{flex-direction:column!important}.tools select{width:100%!important}}
 @media(max-width:600px){.entry,.schedule-list li{grid-template-columns:86px 1fr!important;column-gap:11px!important;padding:12px!important}.entry h2{font-size:14px!important}}
 @media(max-width:380px){.posts{grid-template-columns:1fr!important}}
+</style><style id="news-ui-final-v3">
+/* NEWS-UI-FINAL v3 (2026-12-11): カテゴリピルの重なり修正。
+   原因: v2の .schedule-list li>*:not(time){grid-column:2} が、旧統一CSSの
+   b{grid-row:2} / 最終子{grid-row:1/span 2} と組み合わさり、カテゴリ(b)と
+   タイトル(div/a)が同じセル(2列目・2行目)に入って重なっていた。
+   v3では全子要素の列・行を明示し、重なりを構造的に防ぐ。 */
+.entry,.schedule-list li,.post,.video-card{box-sizing:border-box!important}
+.entry{display:grid!important;grid-template-columns:118px minmax(0,1fr)!important;column-gap:16px!important;row-gap:4px!important;align-items:start!important}
+.entry>.entry-top{grid-column:1!important;grid-row:1/span 3!important;display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:5px!important;min-width:0!important}
+.entry>div:not(.entry-top){grid-column:2!important;grid-row:1/span 3!important;min-width:0!important}
+.entry>h2{grid-column:2!important;grid-row:1!important;min-width:0!important;overflow-wrap:anywhere!important}
+.entry>p{grid-column:2!important;grid-row:2!important;min-width:0!important;overflow-wrap:anywhere!important}
+.entry>.entry-foot{grid-column:2!important;grid-row:3!important;min-width:0!important;flex-wrap:wrap!important;gap:4px 10px!important}
+.entry-top span:first-child{white-space:nowrap!important}
+.entry-top span:last-child{display:inline-block!important;box-sizing:border-box!important;max-width:100%!important;width:auto!important;white-space:normal!important;overflow-wrap:anywhere!important;line-height:1.5!important;text-align:center!important}
+.schedule-list li{display:grid!important;grid-template-columns:118px minmax(0,1fr)!important;column-gap:16px!important;row-gap:5px!important;align-items:start!important}
+.schedule-list li>time{grid-column:1!important;grid-row:1!important;white-space:nowrap!important;min-width:0!important}
+.schedule-list li>b{grid-column:1!important;grid-row:2!important;justify-self:start!important;box-sizing:border-box!important;max-width:100%!important;width:auto!important;white-space:normal!important;overflow-wrap:anywhere!important;line-height:1.5!important;text-align:center!important}
+.schedule-list li>div,.schedule-list li>a{grid-column:2!important;grid-row:1/span 2!important;min-width:0!important;overflow-wrap:anywhere!important;line-height:1.55!important}
+.schedule-list li:not(:has(b))>div,.schedule-list li:not(:has(b))>a{grid-row:1!important}
+.schedule-list li:not(:has(time)){grid-template-columns:minmax(0,1fr)!important}
+.schedule-list li:not(:has(time))>*{grid-column:1!important;grid-row:auto!important}
+.post h3,.video-card h3,.video-card p{overflow-wrap:anywhere!important;min-width:0!important}
+@media(max-width:600px){
+.entry,.schedule-list li{grid-template-columns:92px minmax(0,1fr)!important;column-gap:11px!important;padding:12px!important}
+.entry-top span:last-child,.schedule-list li>b{font-size:10px!important;padding:2px 6px!important}
+}
 </style></body></html>
