@@ -155,6 +155,7 @@ body,body *:not(svg):not(path){font-family:"Zen Maru Gothic","Hiragino Maru Goth
   // HOME直近とNEW INFORMATIONは、SCHEDULE・各ジャンルと同じdata.jsonから描画する。
   // 新着はdata.jsonへ auto_added:true（速報はbreaking:true）とdetected_at付きで追加すること。
   // WEBインタビュー・WEB記事はMAGAZINEへ（category:"WEB・インタビュー"|"WEB・記事"）。ドラマ・配信タブは category:"ドラマ"|"ショートドラマ"|"配信"（SHOWROOM・のぎおび等は「配信」）。
+  // 乃木坂工事中はTVタブに出さない（工事中タブのみ。SCHEDULEにはお仕事として出す）。SCHEDULEはブログ以外のお仕事のみで、ブログ・NEWS専用項目は入れない。
   // NEWS（些細な告知）は category:"ニュース"、news_category:"チケット|ミーグリ|ビジュアル|告知"、template:"news" で追加する。直近のお仕事には出ず、NEWSページと速報（detected_at到来後）に出る。リンクはその内容の公式ページにすること。
   const mini=document.getElementById("home-schedule-items");
   if(mini){
