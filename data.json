@@ -5850,5 +5850,20 @@
     "template": "media",
     "breaking": false,
     "detected_at": "2026-12-18T00:00:00+09:00"
+  },
+  {
+    "date": "2026-12-21",
+    "category": "テレビ",
+    "title": "TBS系「CDTVライブ！ライブ！クリスマス年間ランキングFes.」",
+    "detail": "12月21日18:00〜22:00放送予定。乃木坂46は「最後に階段を駆け上がったのはいつだ？」「是非に及ばず」2曲メドレーを披露。",
+    "home_detail": "12月21日18:00〜22:00放送予定／2曲メドレー披露",
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107832",
+    "publisher": "TBS系",
+    "status": "公式スケジュール・出演発表で確認",
+    "link_status": "公式個別スケジュール",
+    "auto_added": true,
+    "template": "media",
+    "breaking": false,
+    "detected_at": "2026-12-07T20:00:00+09:00"
   }
 ]

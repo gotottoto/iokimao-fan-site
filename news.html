@@ -72,7 +72,7 @@ document.querySelectorAll("[data-cat]").forEach(b=>b.onclick=()=>{category=categ
 document.querySelector("#q").addEventListener("input",render);document.querySelector("#category").addEventListener("change",render);render();
 // NEWSは他タブに入らないミーグリ・チケット先行・ビジュアル・告知専用。NEWS項目はdata.jsonが正規ルート: category:"ニュース", news_category:"チケット|ミーグリ|ビジュアル|告知", template:"news", auto_added:true, detected_at付きで追加する。ミーグリ系（応募開始・詳細発表等）は「ミーグリ」、チケット先行系は「チケット」。
 // リンク(url)はその内容の公式ページ（ビジュアル公開なら公式HP該当ページ、チケット先行ならその先行の案内・申込ページ）にすること。
-fetch("data.json?v=20261211-ui4",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error("data.json unavailable");return r.json()}).then(items=>{
+fetch("data.json?v=20261212-ui5",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error("data.json unavailable");return r.json()}).then(items=>{
  const extra=(Array.isArray(items)?items:[]).filter(e=>e&&e.auto_added===true&&isNewsOnly(e));
  const key=e=>[e.date||"",e.title||"",String(e.url||"").split("?")[0]].join("|");
  const seen=new Set(DATA.map(key));let added=0;
