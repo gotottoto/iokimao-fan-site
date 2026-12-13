@@ -177,4 +177,16 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
 nav.addEventListener('click',function(e){if(e.target.closest('a'))close();});
 })();
 </script>
+<style id="vertical-list-v2">
+/* 一覧は上下配置に統一（2026-12-13ユーザー指示。SCHEDULE/LIVE・EVENTSと同じ形をTV/INFO/MAGAZINE/RADIO/ドラマ・配信/工事中など一覧タブ全てに適用。ブログ2カラムはそのまま） */
+.schedule-list li{grid-template-columns:auto minmax(0,1fr)!important;column-gap:10px!important;row-gap:6px!important}
+.schedule-list li>time{grid-column:1!important;grid-row:1!important;align-self:center!important}
+.schedule-list li>b{grid-column:2!important;grid-row:1!important;justify-self:start!important;align-self:center!important}
+.schedule-list li>div,.schedule-list li>a{grid-column:1/-1!important;grid-row:2!important}
+.schedule-list li:not(:has(time)){grid-template-columns:minmax(0,1fr)!important}
+.schedule-list li:not(:has(time))>*{grid-column:1!important;grid-row:auto!important}
+.entry{grid-template-columns:minmax(0,1fr)!important;row-gap:6px!important}
+.entry>.entry-top{grid-column:1!important;grid-row:1!important;flex-direction:row!important;align-items:center!important;gap:10px!important}
+.entry>div:not(.entry-top),.entry>h2,.entry>p,.entry>.entry-foot{grid-column:1!important;grid-row:auto!important}
+</style>
 </body></html>

@@ -111,13 +111,13 @@ function render(){
    const tag=href?"a":"article";
    const actionLabel=e.status==="verified_official_youtube"?"YouTubeで見る ↗":e.status==="verified_official_broadcaster"?"番組情報を見る ↗":"公式再生リストで探す ↗";
    const attrs=href?' href="'+esc(href)+'" target="_blank" rel="noopener noreferrer"':"";
-   return '<'+tag+' class="entry '+(href?"":"entry-no-link")+'"'+attrs+'><div class="entry-top"><span>'+esc(e.date||"放送日未確認")+'</span><span>テレビ東京系</span></div><h2>'+label+esc(title)+'</h2><p>'+esc(e.detail||"乃木坂工事中 放送回")+'</p><div class="entry-foot"><span>番組アーカイブ</span><span>'+actionLabel+'</span></div></'+tag+'>';
+   return '<'+tag+' class="entry '+(href?"":"entry-no-link")+'"'+attrs+'><div class="entry-top"><span>'+esc(e.date||"放送日未確認")+'</span><span>テレビ東京系</span></div><h2>'+label+esc(title)+'</h2><p>'+esc(e.detail||"乃木坂工事中 放送回")+'</p><div class="entry-foot"><span>'+actionLabel+'</span></div></'+tag+'>';
  }).join("")||'<p class="note">該当する放送回がありません。</p>';
 }
 document.querySelector("#q").addEventListener("input",render);
 document.querySelector("#yearFilter").addEventListener("change",render);
 document.querySelector("#monthFilter").addEventListener("change",render);
-fetch("./data/tv_episodes.json?v=20261213-am4").then(r=>{if(!r.ok)throw new Error("HTTP "+r.status);return r.json()}).then(data=>{
+fetch("./data/tv_episodes.json?v=20261213-am6").then(r=>{if(!r.ok)throw new Error("HTTP "+r.status);return r.json()}).then(data=>{
  if(Array.isArray(data))EPISODES=data.filter(e=>e&&e.date&&e.url&&e.status!=="needs_review");
  render();
 }).catch(err=>{document.querySelector("#archive-status").textContent="放送回データを読み込めませんでした。時間をおいて再読み込みしてください。";console.error(err)});
@@ -289,4 +289,16 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
 nav.addEventListener('click',function(e){if(e.target.closest('a'))close();});
 })();
 </script>
+<style id="vertical-list-v2">
+/* 一覧は上下配置に統一（2026-12-13ユーザー指示。SCHEDULE/LIVE・EVENTSと同じ形をTV/INFO/MAGAZINE/RADIO/ドラマ・配信/工事中など一覧タブ全てに適用。ブログ2カラムはそのまま） */
+.schedule-list li{grid-template-columns:auto minmax(0,1fr)!important;column-gap:10px!important;row-gap:6px!important}
+.schedule-list li>time{grid-column:1!important;grid-row:1!important;align-self:center!important}
+.schedule-list li>b{grid-column:2!important;grid-row:1!important;justify-self:start!important;align-self:center!important}
+.schedule-list li>div,.schedule-list li>a{grid-column:1/-1!important;grid-row:2!important}
+.schedule-list li:not(:has(time)){grid-template-columns:minmax(0,1fr)!important}
+.schedule-list li:not(:has(time))>*{grid-column:1!important;grid-row:auto!important}
+.entry{grid-template-columns:minmax(0,1fr)!important;row-gap:6px!important}
+.entry>.entry-top{grid-column:1!important;grid-row:1!important;flex-direction:row!important;align-items:center!important;gap:10px!important}
+.entry>div:not(.entry-top),.entry>h2,.entry>p,.entry>.entry-foot{grid-column:1!important;grid-row:auto!important}
+</style>
 </body></html>

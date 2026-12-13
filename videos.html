@@ -253,4 +253,11 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
 nav.addEventListener('click',function(e){if(e.target.closest('a'))close();});
 })();
 </script>
+<style id="video-2col-v1">
+/* VIDEOSも1行に2カラム（2026-12-13ユーザー指示、ブログと同じ。380px以下は1カラム） */
+.video-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.video-archive{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important;background:transparent!important;border:0!important;overflow:visible!important}
+.video-archive li{grid-template-columns:minmax(0,1fr)!important;gap:4px!important;background:#fff!important;border:1px solid var(--line)!important;border-radius:12px!important}
+@media(max-width:380px){.video-grid,.video-archive{grid-template-columns:minmax(0,1fr)!important}}
+</style>
 </body></html>
