@@ -106,7 +106,7 @@ footer{padding:22px 4%;font-size:10px;line-height:1.8}
 
 render();
 /* TVタブに乃木坂工事中は出さない（工事中タブのみ）。工事延長中SPは配信イベントのためTVには入れずSCHEDULE/EVENTS側。 */
-fetch("data.json?v=20261213-am3").then(r=>{if(!r.ok)throw new Error("data.json unavailable");return r.json()}).then(items=>{
+fetch("data.json?v=20261213-am4").then(r=>{if(!r.ok)throw new Error("data.json unavailable");return r.json()}).then(items=>{
  const performanceTerms=/歌謡祭|Mステ|ミュージックステーション|CDTV|Venue101|ベストヒット|楽曲披露/i;
  const extra=(Array.isArray(items)?items:[]).filter(e=>e&&e.auto_added===true&&(e.category||"").includes("テレビ")&&!(e.title||"").includes("乃木坂工事中")).map(e=>({...e,category:performanceTerms.test(e.title||"")&&!/インタビュー|コメント出演|VTR出演/.test((e.title||"")+" "+(e.detail||""))?"楽曲披露":"テレビ"}));
  const key=e=>{const u=String(e.url||"").split("?")[0];return (u.endsWith("/")?u.slice(0,-1):u)||[e.date||"",e.title||""].join("|")};
@@ -256,7 +256,10 @@ header nav a.active{font-weight:700!important;color:var(--blue,#188fce)!importan
 @media(max-width:800px){
 header{position:relative!important;grid-template-columns:minmax(0,1fr) auto auto!important}
 header .logo{grid-column:1!important;grid-row:1!important;min-width:0!important}
-header .social{grid-column:2!important;grid-row:1!important}
+header{gap:12px!important}
+header .social{grid-column:2!important;grid-row:1!important;display:flex!important;align-items:center!important;gap:4px!important;height:40px!important;line-height:1!important}
+header .social a{display:inline-flex!important;align-items:center!important;justify-content:center!important;width:36px!important;height:40px!important;line-height:1!important}
+header .social .instagram-icon svg{display:block!important;width:22px!important;height:22px!important;flex:none!important}
 .menu-toggle{grid-column:3!important;grid-row:1!important;display:inline-flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:5px!important;width:44px!important;height:40px!important;padding:0!important;border:1px solid var(--line,#d8eaf4)!important;border-radius:10px!important;background:#fff!important;cursor:pointer!important;-webkit-tap-highlight-color:transparent}
 .menu-toggle span{display:block!important;width:20px!important;height:2px!important;border-radius:2px!important;background:var(--blue,#188fce)!important;transition:transform .2s,opacity .2s}
 .menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
