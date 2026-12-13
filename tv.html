@@ -106,7 +106,7 @@ footer{padding:22px 4%;font-size:10px;line-height:1.8}
 
 render();
 /* TVタブに乃木坂工事中は出さない（工事中タブのみ）。工事延長中SPは配信イベントのためTVには入れずSCHEDULE/EVENTS側。 */
-fetch("data.json?v=20261213-am7").then(r=>{if(!r.ok)throw new Error("data.json unavailable");return r.json()}).then(items=>{
+fetch("data.json?v=20261213-am8").then(r=>{if(!r.ok)throw new Error("data.json unavailable");return r.json()}).then(items=>{
  const performanceTerms=/歌謡祭|Mステ|ミュージックステーション|CDTV|Venue101|ベストヒット|楽曲披露/i;
  const extra=(Array.isArray(items)?items:[]).filter(e=>e&&e.auto_added===true&&(e.category||"").includes("テレビ")&&!(e.title||"").includes("乃木坂工事中")).map(e=>({...e,category:performanceTerms.test(e.title||"")&&!/インタビュー|コメント出演|VTR出演/.test((e.title||"")+" "+(e.detail||""))?"楽曲披露":"テレビ"}));
  const key=e=>{const u=String(e.url||"").split("?")[0];return (u.endsWith("/")?u.slice(0,-1):u)||[e.date||"",e.title||""].join("|")};
@@ -294,5 +294,28 @@ nav.addEventListener('click',function(e){if(e.target.closest('a'))close();});
 .entry{grid-template-columns:minmax(0,1fr)!important;row-gap:6px!important}
 .entry>.entry-top{grid-column:1!important;grid-row:1!important;flex-direction:row!important;align-items:center!important;gap:10px!important}
 .entry>div:not(.entry-top),.entry>h2,.entry>p,.entry>.entry-foot{grid-column:1!important;grid-row:auto!important}
+</style>
+<style id="vertical-list-v3">
+/* 上下配置の重なり修正（2026-12-13、携帯版で日付とタイトルが被る指摘）。
+   原因: news-ui-final-v3 の .schedule-list li:not(:has(b))>div{grid-row:1}
+   は詳細度(0,1,3)で、vertical-list-v2 / radio-vertical-fix の
+   .schedule-list li>div{grid-row:2}(0,1,2)より強く、後ろに書いても負ける。
+   カテゴリピル(b)のないラジオではタイトルdivが日付と同じ1行目に入り重なった。
+   ここでは ul を付けて詳細度を上げ、全子要素の列・行を明示して競合を断つ。
+   配置自体は従来の上下配置（1行目=日付+カテゴリ、2行目=タイトル・詳細）のままで、
+   パソコン版のデザインは変えない。 */
+ul.schedule-list li:has(>time)>time{grid-column:1!important;grid-row:1!important}
+ul.schedule-list li:has(>time)>b{grid-column:2!important;grid-row:1!important}
+ul.schedule-list li:has(>time)>div,ul.schedule-list li:has(>time)>a{grid-column:1/-1!important;grid-row:2!important;min-width:0!important;overflow-wrap:anywhere!important}
+.entries .entry>.entry-top{grid-column:1!important;grid-row:1!important;flex-wrap:wrap!important}
+.entries .entry>div:not(.entry-top){grid-column:1!important;grid-row:2!important;min-width:0!important}
+.entries .entry>h2{grid-column:1!important;grid-row:2!important;min-width:0!important}
+.entries .entry>p{grid-column:1!important;grid-row:3!important;min-width:0!important}
+.entries .entry>.entry-foot{grid-column:1!important;grid-row:4!important;min-width:0!important}
+@media(max-width:800px){
+ul.schedule-list li:has(>time){row-gap:6px!important}
+ul.schedule-list li:has(>time)>time{align-self:center!important}
+.entries .entry{row-gap:6px!important}
+}
 </style>
 </body></html>
