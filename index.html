@@ -150,19 +150,20 @@ body,body *:not(svg):not(path){font-family:"Zen Maru Gothic","Hiragino Maru Goth
  const empty=document.getElementById("breaking-empty");
  if(!root||!empty)return;
  const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
- fetch("data.json?v=20261213-am1",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error("data.json unavailable");return r.json()}).then(items=>{
+ fetch("data.json?v=20261213-am2",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error("data.json unavailable");return r.json()}).then(items=>{
   const all=Array.isArray(items)?items:[];
   // HOME直近とNEW INFORMATIONは、SCHEDULE・各ジャンルと同じdata.jsonから描画する。
   // 新着はdata.jsonへ auto_added:true（速報はbreaking:true）とdetected_at付きで追加すること。
   // WEBインタビュー・WEB記事はMAGAZINEへ（category:"WEB・インタビュー"|"WEB・記事"）。ドラマ・配信タブは category:"ドラマ"|"ショートドラマ"|"配信"（SHOWROOM・のぎおび等は「配信」）。
   // 乃木坂工事中はTVタブに出さない（工事中タブのみ。SCHEDULEにはお仕事として出す）。SCHEDULEはブログ以外のお仕事のみで、ブログ・NEWS専用項目は入れない。
-  // NEWS（些細な告知）は category:"ニュース"、news_category:"チケット|ミーグリ|ビジュアル|告知"、template:"news" で追加する。直近のお仕事には出ず、NEWSページと速報（detected_at到来後）に出る。リンクはその内容の公式ページにすること。
+  // INFO（些細な告知）は category:"ニュース"、news_category:"チケット|ミーグリ|ビジュアル|告知"、template:"news" で追加する。直近のお仕事にも速報にも出さず、INFOページだけに出す（2026-12-13ユーザー指示）。リンクはその内容の公式ページにすること。
+  // 速報は五百城さんの直接の仕事（出演・発売・公演など）とブログ更新だけ。グッズ・注意喚起・チケット先行・ミーグリ応募・ビジュアル等のINFO専用項目は速報に出さない。
   const mini=document.getElementById("home-schedule-items");
   if(mini){
    const latest=all.filter(e=>e&&e.date&&e.url&&e.title&&!/ブログ|情報源|ニュース/.test(e.category||"")&&e.template!=="news").sort((a,b)=>(b.date||"").localeCompare(a.date||"")||(b.detected_at||"").localeCompare(a.detected_at||"")).slice(0,5);
    if(latest.length)mini.innerHTML=latest.map(e=>'<a class="mini-item" href="'+esc(e.url)+'" target="_blank" rel="noopener"><time>'+esc(e.date)+' · '+esc(e.category||"")+'</time><strong>'+esc(e.title)+'</strong><span>'+esc(e.home_detail||e.detail||"")+'</span></a>').join("");
   }
-  const rows=all.filter(e=>e&&e.url&&e.title&&(e.breaking===true||(e.auto_added===true&&e.detected_at))&&(!e.detected_at||new Date(e.detected_at)<=new Date())).sort((a,b)=>(b.detected_at||b.date||"").localeCompare(a.detected_at||a.date||"")||(b.date||"").localeCompare(a.date||"")).slice(0,3);
+  const rows=all.filter(e=>e&&e.url&&e.title&&e.template!=="news"&&!/ニュース|情報源/.test(e.category||"")&&(e.breaking===true||(e.auto_added===true&&e.detected_at))&&(!e.detected_at||new Date(e.detected_at)<=new Date())).sort((a,b)=>(b.detected_at||b.date||"").localeCompare(a.detected_at||a.date||"")||(b.date||"").localeCompare(a.date||"")).slice(0,3);
   if(!rows.length){empty.textContent="次の速報が届くまで、最新の速報をここに掲載します。";return;}
   empty.hidden=true;
   root.innerHTML=rows.map(e=>{
