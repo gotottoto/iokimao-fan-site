@@ -157,7 +157,7 @@ body,body *:not(svg):not(path){font-family:"Zen Maru Gothic","Hiragino Maru Goth
  const empty=document.getElementById("breaking-empty");
  if(!root||!empty)return;
  const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
- fetch("data.json?v=20261214-am8",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error("data.json unavailable");return r.json()}).then(items=>{
+ fetch("data.json?v=20261214-am9",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error("data.json unavailable");return r.json()}).then(items=>{
   const all=Array.isArray(items)?items:[];
   // HOME直近とNEW INFORMATIONは、SCHEDULE・各ジャンルと同じdata.jsonから描画する。
   // 新着はdata.jsonへ auto_added:true（速報はbreaking:true）とdetected_at付きで追加すること。
@@ -177,7 +177,7 @@ body,body *:not(svg):not(path){font-family:"Zen Maru Gothic","Hiragino Maru Goth
   empty.hidden=true;
   root.innerHTML=rows.map(e=>{
    const category=e.category||"公式情報";
-   const type=e.template||(category.includes("雑誌")?"magazine":category.includes("ブログ")?"blog":category.includes("選抜")||category.includes("イベント")?"selection":/(テレビ|ラジオ|WEB|配信)/.test(category)?"media":"event");
+   const type=e.template||(category.includes("雑誌")?"magazine":category.includes("ブログ")?"blog":category.includes("選抜")||category.includes("イベント")?"selection":/(テレビ|楽曲披露|ラジオ|WEB|配信)/.test(category)?"media":"event");
    return '<a class="breaking-card breaking-card--'+esc(type)+'" href="'+esc(e.url)+'" target="_blank" rel="noopener noreferrer"><div class="breaking-meta"><span>'+esc(e.date||"日付確認中")+'</span><span>'+esc(category)+'</span></div><strong>'+esc(e.title)+'</strong><p>'+esc(e.detail||"公式ページで詳細を確認できます。")+'</p></a>';
   }).join("");
  }).catch(()=>{empty.textContent="速報を読み込めませんでした。時間をおいて再度ご確認ください。"});
