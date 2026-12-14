@@ -58,3 +58,24 @@ https://www.amazon.co.jp/dp/B0HQNFQ9Y1
 
 #五百城茉央 #乃木坂46
 
+## CENTRAL MUSIC & ENTERTAINMENT FESTIVAL 2027 curated by THE FIRST TAKE
+
+【ライブ・イベント】CENTRAL MUSIC & ENTERTAINMENT FESTIVAL 2027 curated by THE FIRST TAKE
+https://central-fest.com/s/cnt2027/page/artists
+
+#五百城茉央 #乃木坂46
+
+## 日本テレビ系「踊る！さんま御殿!!」さんま御殿30年目突入SP
+
+【テレビ】日本テレビ系「踊る！さんま御殿!!」さんま御殿30年目突入SP
+https://bangumi.org/tv_events/seasons?season_id=150
+
+#五百城茉央 #乃木坂46
+
+## CREATEs presents IDOL RUNWAY COLLECTION 2027 SPRING/SUMMER Supported by TGC
+
+【ライブ・イベント】CREATEs presents IDOL RUNWAY COLLECTION 2027 SPRING/SUMMER Supported by TGC
+https://www.nogizaka46.com/s/n46/news/detail/102498
+
+#五百城茉央 #乃木坂46
+
