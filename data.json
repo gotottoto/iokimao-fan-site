@@ -1,5 +1,21 @@
 [
   {
+    "date": "2027-04-03",
+    "category": "ライブ・イベント",
+    "title": "CENTRAL MUSIC & ENTERTAINMENT FESTIVAL 2027 curated by THE FIRST TAKE",
+    "detail": "横浜・みなとみらい地区の複数会場で開催される都市型音楽フェス。乃木坂46は4月3日に出演。出演者は後日発表",
+    "home_detail": "横浜・みなとみらい地区／乃木坂46は4月3日に出演・出演者は後日発表",
+    "url": "https://central-fest.com/s/cnt2027/page/artists",
+    "publisher": "CENTRAL公式",
+    "status": "CENTRAL公式アーティストページで乃木坂46の4月3日出演を確認（2026-12-15確認）。出演者個別発表はまだで、ユーザー判断により掲載。会場ステージ・時間・チケット先行は未発表のため未記載",
+    "link_status": "公式アーティストページ",
+    "auto_added": true,
+    "template": "event",
+    "event_type": "フェス",
+    "breaking": true,
+    "detected_at": "2026-12-15T07:19:00+09:00"
+  },
+  {
     "date": "2026-12-22",
     "category": "テレビ",
     "title": "日本テレビ系「踊る！さんま御殿!!」さんま御殿30年目突入SP",
