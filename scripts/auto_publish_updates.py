@@ -115,6 +115,10 @@ def category_for(title: str, detail: str, url: str) -> str | None:
         return "雑誌"
     if any(k in text for k in ("ラジオ", "nhk am", "文化放送", "ニッポン放送", "tokyo fm", "j-wave", "fm yokohama", "mbsラジオ", "らじらー", "レコメン", "乃木坂46の「の」", "乃木坂46の『の』")):
         return "ラジオ"
+    # Stage/musical performances use their own category (2026-12-14 user instruction).
+    # 舞台挨拶 (film greeting) is not a stage performance and stays ライブ/イベント below.
+    if "舞台挨拶" not in text and any(k in text for k in ("ミュージカル", "舞台公演", "演劇", "ストレートプレイ", "musical")):
+        return "舞台/ミュージカル"
     if any(k in text for k in ("ランウェイ", "ファッションショー", "girlsaward", "girls award", "東京ガールズコレクション", "tgc", "idol runway collection", "irc 2026", "ファッションイベント", "ライブ/イベント", "ライブ・イベント", "全国ツアー", "真夏の全国ツアー", "ミート＆グリート", "ミート&グリート", "握手会", "リアルミーグリ", "オンラインミーグリ", "ミニライブ", "発売記念", "vmaj", "イベント", "フェス", "舞台挨拶", "公開収録", "記者会見")):
         return "ライブ/イベント"
     if any(k in text for k in ("web", "配信", "showroom", "youtube", "tiktok", "instagram", "ショートドラマ", "ドラマ", "のぎ動画", "オンライン", "tbsスパークル")):
@@ -277,7 +281,7 @@ def main() -> int:
 
     # Official news includes group-wide live events, runway appearances, and single mini-lives.
     news_index = BASE + "/s/n46/news/list"
-    event_news_keywords = ("ランウェイ", "girlsaward", "東京ガールズコレクション", "tgc", "idol runway", "vmaj", "真夏の全国ツアー", "全国ツアー", "アンダーライブ", "ミニライブ", "フェス", "ミート＆グリート", "ミート&グリート", "コンサート", "ライブ出演")
+    event_news_keywords = ("ミュージカル", "舞台公演", "ランウェイ", "girlsaward", "東京ガールズコレクション", "tgc", "idol runway", "vmaj", "真夏の全国ツアー", "全国ツアー", "アンダーライブ", "ミニライブ", "フェス", "ミート＆グリート", "ミート&グリート", "コンサート", "ライブ出演")
     try:
         news_links = links_from(news_index)
         checked_news = 0
@@ -304,7 +308,7 @@ def main() -> int:
             if not any(name in event_text for name in ("五百城", "乃木坂46")):
                 continue
             category = category_for(title, detail_text, url)
-            if category != "ライブ/イベント":
+            if category not in ("ライブ/イベント", "舞台/ミュージカル"):
                 continue
             event_date = extract_event_date(title, detail_text)
             if not event_date:
@@ -315,7 +319,7 @@ def main() -> int:
                 "detail": "乃木坂46公式ニュースから自動取得。詳細は公式告知をご確認ください。",
                 "url": url, "source_url": url, "status": "official_news_event_auto",
                 "auto_added": True, "template": template_for(title, category),
-                "event_type": "ミニライブ" if "ミニライブ" in title else "ライブ・イベント",
+                "event_type": "舞台/ミュージカル" if category == "舞台/ミュージカル" else ("ミニライブ" if "ミニライブ" in title else "ライブ・イベント"),
                 "breaking": is_breaking_news(title, category, detail_text), "detected_at": now,
             }
             time.sleep(0.1)
