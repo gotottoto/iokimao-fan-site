@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-20",
+    "category": "レギュラー",
+    "episode": 595,
+    "title": "#595 B級ニュース",
+    "detail": "12月20日深夜24:15〜放送予定",
+    "url": "https://www.nogizaka46.com/s/n46/news/detail/102480",
+    "source_url": "https://www.nogizaka46.com/s/n46/news/detail/102480",
+    "status": "verified_official_broadcaster",
+    "title_status": "official_news_preview",
+    "link_status": "verified_official_broadcaster"
+  },
+  {
     "date": "2026-12-13",
     "category": "レギュラー",
     "episode": 594,
@@ -3014,16 +3026,5 @@
     "status": "needs_review",
     "detected_at": "2026-12-06T17:47:38.821518+00:00",
     "last_checked_at": "2026-12-11T01:57:08.198455+00:00"
-  },
-  {
-    "date": null,
-    "category": "レギュラー",
-    "title": "＜次回予告＞「乃木坂工事中」 TV | 2026.12.14",
-    "detail": "公式ニュース一覧で確認した次回予告。放送日は別途確認が必要です。",
-    "url": "https://sp.nogizaka46.com/p/news/102480",
-    "source_url": "https://sp.nogizaka46.com/p/news/102480",
-    "status": "needs_review",
-    "detected_at": "2026-12-14T05:35:41.256690+00:00",
-    "last_checked_at": "2026-12-14T23:22:10.999953+00:00"
   }
 ]
