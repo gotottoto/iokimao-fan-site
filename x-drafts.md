@@ -51,3 +51,10 @@ https://www.nhk.jp/g/ts/WX1N9WR8GY/blog/bl/p7x4Gzaqg7/bp/pgQ51voOKg/
 
 #五百城茉央 #乃木坂46
 
+## 日経マネー 2027年2月号
+
+【雑誌】日経マネー 2027年2月号
+https://www.amazon.co.jp/dp/B0HQNFQ9Y1
+
+#五百城茉央 #乃木坂46
+
