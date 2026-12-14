@@ -36,7 +36,7 @@ body,body *:not(svg):not(path){font-family:"Zen Maru Gothic","Hiragino Maru Goth
 <main>
 <section class="profile">
 <div class="portrait"><img src="https://www.nogizaka46.com/images/46/ec1/9c670b4ade367a2f551f26eef4450.jpg" alt="五百城茉央 公式プロフィール写真"></div>
-<div class="profile-info"><div class="eyebrow">NOGIZAKA46 · 5TH GENERATION</div><h1>五百城 茉央</h1><div class="roman">Mao Ioki</div><div class="member-label">乃木坂46 5期生 · 2022年加入</div>
+<div class="profile-info"><div class="eyebrow">NOGIZAKA46 · 5TH GENERATION</div><h1>五百城 茉央</h1><div class="roman">Mao Ioki</div><div class="member-label">乃木坂46 5期生 · 2022年加入</div><div class="profile-countdown"><span class="cd-pill">🎂 誕生日（7月29日）まで<span id="cd-birthday">あと…日</span></span><span class="cd-pill">🏯 加入記念日（2月1日）まで<span id="cd-joined">あと…日</span></span></div>
 <div class="facts">
 <div class="fact"><div class="fact-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.7" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></div><div><small>BIRTHPLACE</small><strong>兵庫県</strong></div></div>
 
@@ -52,7 +52,7 @@ body,body *:not(svg):not(path){font-family:"Zen Maru Gothic","Hiragino Maru Goth
 <path d="M9.5 4.5h5M10.5 6v8" stroke-width="1" stroke-linecap="round"/>
 <rect x="8.5" y="16" width="7" height="5" rx="1.4" stroke-width="1.5"/>
 <path d="M10 18h4" stroke-width="1" stroke-linecap="round"/>
-</g></svg></div><div><small>PENLIGHT COLOR</small><strong class="colors"><span>ターコイズ × 青</span></strong></div></div>
+</g></svg></div><div><small>PENLIGHT COLOR</small><strong class="colors"><i class="color-dot" style="background:#40c9c8"></i><i class="color-dot" style="background:#2585df"></i><span>ターコイズ × 青</span></strong></div></div>
 </div>
 <div class="links"><h2>OFFICIAL LINKS</h2><div class="linkrow"><a class="pill" href="https://www.nogizaka46.com/s/n46/artist/55396" target="_blank" rel="noopener">公式プロフィール ↗</a><a class="pill" href="https://www.nogizaka46.com/s/n46/diary/MEMBER/list?ct=55396" target="_blank" rel="noopener">公式ブログ ↗</a><a class="pill" href="https://www.instagram.com/mao.ioki.official/" target="_blank" rel="noopener">Instagram ↗</a></div></div>
 </div></section>
@@ -223,4 +223,31 @@ header.site-header nav a:last-child{border-bottom:none!important}
 header.site-header nav a.active{background:var(--pale,#eefaff)!important;border-radius:8px!important}
 }
 @media(max-width:400px){header.site-header .logo .script{font-size:27px!important}header.site-header .logo small{letter-spacing:.18em!important}}
-</style></body></html>
+</style><style id="countdown-v1">
+/* カウントダウン（2026-12-14ユーザー指示）: 誕生日7月29日・加入記念日2月1日（2022年2月1日加入） */
+.profile-countdown{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.profile-countdown .cd-pill{display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border:1.5px solid #cdeaf5;border-radius:999px;background:linear-gradient(120deg,#ffffff,#eefaff 60%,#fdf2f7);box-shadow:0 3px 10px rgba(24,143,206,.10);font-size:12px;color:#486b86;white-space:nowrap}
+.profile-countdown .cd-pill span{font-weight:700;color:#e05a83}
+.color-dot{display:inline-block;width:14px;height:14px;border-radius:50%;vertical-align:-2px;margin-right:4px;box-shadow:inset 0 0 0 1px rgba(37,79,123,.15)}
+@media(max-width:620px){.profile-countdown .cd-pill{font-size:11.5px;padding:6px 12px}}
+</style>
+<script id="countdown-v1-js">
+(function(){
+ // 今日（Asia/Tokyo）から次の誕生日・加入記念日までの日数。当日はお祝い表示
+ var today=new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Tokyo",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
+ function daysUntil(month,day){
+  var y=Number(today.slice(0,4));
+  var target=Date.UTC(y,month-1,day), now=Date.parse(today+"T00:00:00Z");
+  if(target<now)target=Date.UTC(y+1,month-1,day);
+  return Math.round((target-now)/86400000);
+ }
+ function set(id,month,day,todayText){
+  var el=document.getElementById(id);if(!el)return;
+  var d=daysUntil(month,day);
+  el.textContent=d===0?todayText:"あと"+d+"日";
+ }
+ set("cd-birthday",7,29,"今日が誕生日🎉");
+ set("cd-joined",2,1,"今日が加入記念日🎉");
+})();
+</script>
+</body></html>
