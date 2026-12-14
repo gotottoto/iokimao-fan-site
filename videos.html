@@ -293,4 +293,8 @@ header.site-header nav a:last-child{border-bottom:none!important}
 header.site-header nav a.active{background:var(--pale,#eefaff)!important;border-radius:8px!important}
 }
 @media(max-width:400px){header.site-header .logo .script{font-size:27px!important}header.site-header .logo small{letter-spacing:.18em!important}}
+</style><style id="video-pc-3col-v1">
+/* VIDEOSはパソコン版(801px以上)で1行3カラム（2026-12-14ユーザー指示）。
+   携帯版は従来通り1行2カラム、380px以下は1カラム（video-2col-v1）。 */
+@media(min-width:801px){.video-grid,.video-archive{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
 </style></body></html>

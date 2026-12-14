@@ -72,7 +72,7 @@ document.querySelectorAll("[data-cat]").forEach(b=>b.onclick=()=>{category=categ
 document.querySelector("#q").addEventListener("input",render);document.querySelector("#category").addEventListener("change",render);render();
 // NEWSは他タブに入らないミーグリ・チケット先行・ビジュアル・告知専用。NEWS項目はdata.jsonが正規ルート: category:"ニュース", news_category:"チケット|ミーグリ|ビジュアル|告知", template:"news", auto_added:true, detected_at付きで追加する。ミーグリ系（応募開始・詳細発表等）は「ミーグリ」、チケット先行系は「チケット」。
 // リンク(url)はその内容の公式ページ（ビジュアル公開なら公式HP該当ページ、チケット先行ならその先行の案内・申込ページ）にすること。
-fetch("data.json?v=20261214-pm4",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error("data.json unavailable");return r.json()}).then(items=>{
+fetch("data.json?v=20261214-pm6",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error("data.json unavailable");return r.json()}).then(items=>{
  const extra=(Array.isArray(items)?items:[]).filter(e=>e&&e.auto_added===true&&isNewsOnly(e));
  const key=e=>[e.date||"",e.title||"",String(e.url||"").split("?")[0]].join("|");
  const seen=new Set(DATA.map(key));let added=0;
@@ -280,4 +280,16 @@ header.site-header nav a:last-child{border-bottom:none!important}
 header.site-header nav a.active{background:var(--pale,#eefaff)!important;border-radius:8px!important}
 }
 @media(max-width:400px){header.site-header .logo .script{font-size:27px!important}header.site-header .logo small{letter-spacing:.18em!important}}
+</style><style id="vertical-list-v4">
+/* 工事中タブの文字被り修正（2026-12-14ユーザー指摘）。
+   原因: vertical-list-v3 の .entries .entry>div:not(.entry-top){grid-row:2}
+   は詳細度(0,3,1)で .entries .entry>.entry-foot{grid-row:4}(0,3,0)より強く、
+   entry-foot（「YouTubeで見る」等）がタイトル(h2)と同じ2行目に入って重なっていた。
+   entry-footを除外し、全子要素の行を明示して競合を断つ。
+   同じ構造のbooks/worksでも起きるため、vertical-list適用ページ全てに入れる。 */
+main .entries .entry>.entry-top{grid-column:1!important;grid-row:1!important;min-width:0!important}
+main .entries .entry>div:not(.entry-top):not(.entry-foot){grid-column:1!important;grid-row:2!important;min-width:0!important;overflow-wrap:anywhere!important}
+main .entries .entry>h2{grid-column:1!important;grid-row:2!important;min-width:0!important;overflow-wrap:anywhere!important}
+main .entries .entry>p{grid-column:1!important;grid-row:3!important;min-width:0!important;overflow-wrap:anywhere!important}
+main .entries .entry>.entry-foot{grid-column:1!important;grid-row:4!important;min-width:0!important;flex-wrap:wrap!important}
 </style></body></html>
