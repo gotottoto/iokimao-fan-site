@@ -1,0 +1,24 @@
+{
+  "name": "Mao Ioki | 五百城茉央 非公式ファンサイト",
+  "short_name": "五百城茉央",
+  "description": "乃木坂46 五百城茉央の活動をまとめる非公式ファンサイト",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#dff3fa",
+  "theme_color": "#dff3fa",
+  "icons": [
+    {
+      "src": "logo.svg?v=20261214-mark1",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "apple-touch-icon.svg?v=20261214-mark1",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
