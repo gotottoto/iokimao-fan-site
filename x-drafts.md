@@ -86,3 +86,10 @@ https://www.nogizaka46.com/s/n46/media/detail/107866
 
 #五百城茉央 #乃木坂46
 
+## 日経マネー 2027年2月号
+
+【雑誌】日経マネー 2027年2月号
+https://www.nogizaka46.com/s/n46/media/detail/107834
+
+#五百城茉央 #乃木坂46
+
