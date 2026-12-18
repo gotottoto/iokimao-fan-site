@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-18",
+    "category": "ニュース",
+    "news_category": "ビジュアル",
+    "title": "「乃木坂工事延長中 クリスマスイブだよ！歌って笑って全員集合SP」キービジュアル公開・MCモグライダー出演決定",
+    "detail": "12月24日21:00からLeminoプレミアムで独占生配信。キービジュアルが公開され、番組MCとしてモグライダーの出演が決定／伊藤理々杏・林瑠奈・奥田いろはは不参加",
+    "home_detail": "12月24日21:00からLeminoプレミアムで独占生配信。キービジュアル公開、MCはモグライダー",
+    "url": "https://www.nogizaka46.com/s/n46/news/detail/102513",
+    "publisher": "乃木坂46公式",
+    "status": "乃木坂46公式NEWS（2026-12-18）で確認。五百城茉央出演番組",
+    "link_status": "公式個別ページ",
+    "auto_added": true,
+    "template": "news",
+    "breaking": false,
+    "detected_at": "2026-12-18T15:55:00+09:00"
+  },
+  {
     "date": "2026-12-16",
     "category": "ニュース",
     "news_category": "告知",
@@ -654,7 +670,7 @@
     "date": "2026-12-24",
     "category": "ライブ・イベント",
     "title": "乃木坂工事延長中 クリスマスイブだよ！歌って笑って全員集合SP",
-    "detail": "Leminoプレミアムで21:00から生配信。バラエティ企画とスペシャルライブの2本立て／奥田いろはは休演",
+    "detail": "Leminoプレミアムで21:00から生配信。バラエティ企画とスペシャルライブの2本立て、MCはモグライダー／伊藤理々杏・林瑠奈・奥田いろはは不参加",
     "home_detail": "Leminoプレミアムで21:00から生配信",
     "url": "https://www.nogizaka46.com/s/n46/media/detail/107736",
     "publisher": "乃木坂46／Lemino",
