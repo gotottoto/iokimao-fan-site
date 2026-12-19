@@ -1,5 +1,37 @@
 [
   {
+    "date": "2026-12-19",
+    "category": "ニュース",
+    "news_category": "告知",
+    "title": "15周年「FAN'S PHOTO GALLERY」企画・メンバー手書き似顔絵スタンプ配布",
+    "detail": "乃木坂46との思い出写真を募集し、特設サイトの「15」ビジュアルに反映。五百城茉央が書いた似顔絵スタンプを公式NEWSページからダウンロードできる。応募は第一弾12月19日〜31日、第二弾2027年2月17日〜28日、第三弾5月1日〜9日、第四弾7月3日〜9月12日",
+    "home_detail": "茉央ちゃんが書いた似顔絵スタンプをダウンロードできる。応募第一弾は12月31日まで",
+    "url": "https://www.nogizaka46.com/s/n46/news/detail/102525",
+    "status": "乃木坂46公式NEWS（2026-12-19）で確認。五百城茉央作のスタンプあり",
+    "template": "news",
+    "breaking": false,
+    "detected_at": "2026-12-20T00:02:00+09:00",
+    "publisher": "乃木坂46公式",
+    "link_status": "公式個別ページ",
+    "auto_added": true
+  },
+  {
+    "date": "2026-12-19",
+    "category": "ニュース",
+    "news_category": "告知",
+    "title": "15周年 未来予想ニュース「五百城茉央＆大越ひなの 予想以上の大物を釣り上げてしまう」",
+    "detail": "15周年特設サイトの未来予想ニュース。五百城茉央＆大越ひなのが予想以上の大物を釣り上げてしまう",
+    "home_detail": "五百城茉央＆大越ひなの 予想以上の大物を釣り上げてしまう",
+    "url": "https://www.nogizaka46.com/s/n46/page/15th_anniversary",
+    "status": "乃木坂46公式15周年特設サイトで確認",
+    "template": "news",
+    "breaking": false,
+    "detected_at": "2026-12-20T00:02:00+09:00",
+    "publisher": "乃木坂46公式",
+    "link_status": "公式特設サイト",
+    "auto_added": true
+  },
+  {
     "date": "2027-02-17",
     "category": "ライブ・イベント",
     "title": "15th YEAR BIRTHDAY LIVE at ARIAKE ARENA",
