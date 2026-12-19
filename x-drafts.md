@@ -93,3 +93,24 @@ https://www.nogizaka46.com/s/n46/media/detail/107834
 
 #五百城茉央 #乃木坂46
 
+## 乃木坂46 真夏の全国ツアー2027
+
+【ライブ・イベント】乃木坂46 真夏の全国ツアー2027
+https://www.nogizaka46.com/s/n46/news/detail/102520
+
+#五百城茉央 #乃木坂46
+
+## 15th YEAR BIRTHDAY LIVE at TOKYO DOME
+
+【ライブ・イベント】15th YEAR BIRTHDAY LIVE at TOKYO DOME
+https://www.nogizaka46.com/s/n46/news/detail/102519
+
+#五百城茉央 #乃木坂46
+
+## 15th YEAR BIRTHDAY LIVE at ARIAKE ARENA
+
+【ライブ・イベント】15th YEAR BIRTHDAY LIVE at ARIAKE ARENA
+https://www.nogizaka46.com/s/n46/news/detail/102519
+
+#五百城茉央 #乃木坂46
+
