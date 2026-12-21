@@ -114,3 +114,10 @@ https://www.nogizaka46.com/s/n46/news/detail/102519
 
 #五百城茉央 #乃木坂46
 
+## fashion tech news「五百城茉央が古着で組んだ、冬のお出かけコーデ3スタイル」
+
+【WEB・インタビュー】fashion tech news「五百城茉央が古着で組んだ、冬のお出かけコーデ3スタイル」
+https://fashiontechnews.zozo.com/articles/mao_ioki_luik
+
+#五百城茉央 #乃木坂46
+
