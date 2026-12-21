@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-31",
+    "category": "楽曲披露",
+    "title": "CDTVライブ！ライブ！年越しカウントダウンFes.2026→2027",
+    "detail": "23:45〜29:00放送。歌唱曲・タイムテーブルは12月31日12:00に公式サイトで発表",
+    "home_detail": "23:45〜29:00放送",
+    "url": "https://natalie.mu/music/news/704062",
+    "status": "音楽ナタリー（2026-12-21発表）で乃木坂46出演確認",
+    "link_status": "個別記事",
+    "auto_added": true,
+    "template": "tv",
+    "breaking": true,
+    "detected_at": "2026-12-21T23:43:00+09:00"
+  },
+  {
     "date": "2026-12-21",
     "category": "WEB・インタビュー",
     "title": "fashion tech news「五百城茉央が古着で組んだ、冬のお出かけコーデ3スタイル」",
