@@ -121,3 +121,10 @@ https://fashiontechnews.zozo.com/articles/mao_ioki_luik
 
 #五百城茉央 #乃木坂46
 
+## CDTVライブ！ライブ！年越しカウントダウンFes.2026→2027
+
+【楽曲披露】CDTVライブ！ライブ！年越しカウントダウンFes.2026→2027
+https://natalie.mu/music/news/704062
+
+#五百城茉央 #乃木坂46
+
