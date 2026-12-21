@@ -1,16 +1,27 @@
 [
   {
+    "date": "2026-12-27",
+    "category": "レギュラー",
+    "episode": 596,
+    "title": "#596 B級ニュース2026後半戦",
+    "detail": "12月27日深夜24:15〜放送予定",
+    "url": "https://www.nogizaka46.com/s/n46/news/detail/102515",
+    "source_url": "https://www.nogizaka46.com/s/n46/news/detail/102515",
+    "status": "verified_official_broadcaster",
+    "title_status": "official_news_preview",
+    "link_status": "verified_official_broadcaster"
+  },
+  {
     "date": "2026-12-20",
     "category": "レギュラー",
     "episode": 595,
-    "title": "＜次回予告＞「乃木坂工事中」 TV | 2026.12.14",
-    "detail": "公式ニュース一覧で確認した次回予告。放送日は別途確認が必要です。",
-    "url": "https://sp.nogizaka46.com/p/news/102480",
-    "source_url": "https://sp.nogizaka46.com/p/news/102480",
-    "status": "needs_review",
-    "title_status": "official_news_preview",
-    "link_status": "verified_official_broadcaster",
-    "last_checked_at": "2026-12-15T16:59:45.416300+00:00"
+    "title": "#595 B級ニュース大賞 2026 前編",
+    "detail": "配信中で公開",
+    "url": "https://youtu.be/oEIIzr6ZKxY",
+    "source_url": "https://www.nogizaka46.com/s/n46/news/detail/102526",
+    "status": "verified_official_youtube",
+    "title_status": "official_news_verified",
+    "link_status": "verified_official_youtube"
   },
   {
     "date": "2026-12-13",
@@ -3027,16 +3038,5 @@
     "status": "needs_review",
     "detected_at": "2026-12-06T17:47:38.821518+00:00",
     "last_checked_at": "2026-12-11T01:57:08.198455+00:00"
-  },
-  {
-    "date": null,
-    "category": "レギュラー",
-    "title": "＜次回予告＞「乃木坂工事中」 TV | 2026.12.21",
-    "detail": "公式ニュース一覧で確認した次回予告。放送日は別途確認が必要です。",
-    "url": "https://sp.nogizaka46.com/p/news/102515",
-    "source_url": "https://sp.nogizaka46.com/p/news/102515",
-    "status": "needs_review",
-    "detected_at": "2026-12-20T18:46:28.596560+00:00",
-    "last_checked_at": "2026-12-20T22:16:06.968649+00:00"
   }
 ]
