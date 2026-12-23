@@ -128,3 +128,10 @@ https://natalie.mu/music/news/704062
 
 #五百城茉央 #乃木坂46
 
+## 日経エンタテインメント! 乃木坂46 Special 2027
+
+【雑誌】日経エンタテインメント! 乃木坂46 Special 2027
+https://www.nogizaka46.com/s/n46/news/detail/102533
+
+#五百城茉央 #乃木坂46
+
