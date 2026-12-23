@@ -1,5 +1,20 @@
 [
   {
+    "date": "2027-01-22",
+    "category": "雑誌",
+    "title": "日経エンタテインメント! 乃木坂46 Special 2027",
+    "detail": "3期生から6期生まで32名のソロインタビュー掲載。2,750円（税込）。特別付録は43rdシングル選抜メンバークリアファイル",
+    "home_detail": "32名のソロインタビュー掲載",
+    "url": "https://www.nogizaka46.com/s/n46/news/detail/102533",
+    "publisher": "日経BP",
+    "status": "乃木坂46公式NEWS（2026-12-23）で発売決定を確認。3〜6期生32名のソロインタビュー",
+    "link_status": "公式NEWS個別ページ",
+    "auto_added": true,
+    "template": "magazine",
+    "breaking": true,
+    "detected_at": "2026-12-23T16:06:00+09:00"
+  },
+  {
     "date": "2026-12-31",
     "category": "楽曲披露",
     "title": "CDTVライブ！ライブ！年越しカウントダウンFes.2026→2027",
