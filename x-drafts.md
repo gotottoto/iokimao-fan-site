@@ -142,3 +142,10 @@ https://www.nogizaka46.com/s/n46/diary/detail/105110?ima=2324&cd=MEMBER
 
 #五百城茉央 #乃木坂46
 
+## Mikiki「五百城茉央が歌とギターで伝える夢や希望――忌野清志郎の名曲に彩られたミュージカル『JUMP』に向け語る」
+
+【WEB・インタビュー】Mikiki「五百城茉央が歌とギターで伝える夢や希望――忌野清志郎の名曲に彩られたミュージカル『JUMP』に向け語る」
+https://mikiki.tokyo.jp/articles/-/47012
+
+#五百城茉央 #乃木坂46
+
