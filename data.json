@@ -511,14 +511,15 @@
     "date": "2026-12-24",
     "category": "ブログ",
     "title": "はじまるよ！",
-    "detail": "五百城茉央の乃木坂46公式ブログ。",
+    "detail": "工事延長中SPのリハーサル中、楽屋レポート",
     "url": "https://www.nogizaka46.com/s/n46/diary/detail/105110?ima=2324&cd=MEMBER",
     "source_url": "https://www.nogizaka46.com/s/n46/diary/MEMBER/list?cd=MEMBER&ct=55396",
     "status": "official_blog_auto",
     "auto_added": true,
     "template": "blog",
     "breaking": true,
-    "detected_at": "2026-12-24T16:23:23+00:00"
+    "detected_at": "2026-12-24T16:23:23+00:00",
+    "home_detail": "工事延長中SPのリハーサル中、楽屋レポート"
   },
   {
     "date": "2026-12-23",
