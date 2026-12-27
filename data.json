@@ -356,6 +356,21 @@
   },
   {
     "date": "2027-01-10",
+    "category": "ラジオ",
+    "title": "「らじらー！サンデー」",
+    "detail": "担当：五百城茉央　ゲスト：瀬戸口心月・大越ひなの　20:05～22:55",
+    "home_detail": "担当：五百城茉央　ゲスト：瀬戸口心月・大越ひなの",
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/106124?pri1=202701&wd00=2027&wd01=01&wd02=10",
+    "publisher": "NHK",
+    "status": "乃木坂46公式個別スケジュールで確認。ゲストはらじらー！サンデー公式X（2026-12-27）で確認",
+    "link_status": "公式個別スケジュール",
+    "auto_added": true,
+    "template": "media",
+    "breaking": false,
+    "detected_at": "2026-12-27T23:12:00+09:00"
+  },
+  {
+    "date": "2027-01-10",
     "category": "ニュース",
     "news_category": "チケット",
     "title": "IDOL RUNWAY COLLECTION 2027 ぴあ先行開始",
