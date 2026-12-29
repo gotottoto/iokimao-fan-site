@@ -149,3 +149,10 @@ https://mikiki.tokyo.jp/articles/-/47012
 
 #五百城茉央 #乃木坂46
 
+## 週刊ヤングマガジン
+
+【雑誌】週刊ヤングマガジン
+https://www.nogizaka46.com/s/n46/media/detail/107924?pri1=202701&wd00=2027&wd01=01&wd02=12
+
+#五百城茉央 #乃木坂46
+
