@@ -463,6 +463,22 @@
   {
     "date": "2026-12-29",
     "category": "ニュース",
+    "news_category": "告知",
+    "title": "【のぎ動画】「齋藤飛鳥卒業コンサート」配信開始",
+    "detail": "2023年5月17日・18日に東京ドームで開催された齋藤飛鳥卒業コンサートのライブ映像が、のぎ動画で配信開始。五百城茉央も出演した公演",
+    "home_detail": "2023年5月17日・18日 東京ドーム公演のライブ映像。五百城茉央も出演",
+    "url": "https://nogidoga.com/categories/983718526986485762?seriesId=1110849533371219969",
+    "publisher": "のぎ動画",
+    "status": "乃木坂46公式NEWS（2026-12-29、https://www.nogizaka46.com/s/n46/news/detail/102550）で配信開始を確認",
+    "link_status": "のぎ動画配信ページ",
+    "auto_added": true,
+    "template": "news",
+    "breaking": false,
+    "detected_at": "2026-12-30T09:39:00+09:00"
+  },
+  {
+    "date": "2026-12-29",
+    "category": "ニュース",
     "news_category": "ミーグリ",
     "title": "43rdシングル「君ロス」オンラインM&G 第3次応募保障期間開始",
     "detail": "第3次応募保障期間：2026年12月29日〜2027年1月6日",
