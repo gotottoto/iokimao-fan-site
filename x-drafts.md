@@ -163,3 +163,10 @@ https://www.nogizaka46.com/s/n46/diary/detail/105132?ima=5549&cd=MEMBER
 
 #五百城茉央 #乃木坂46
 
+## CDTVライブ！ライブ！年越しカウントダウンFes.2026→2027
+
+【楽曲披露】CDTVライブ！ライブ！年越しカウントダウンFes.2026→2027
+https://natalie.mu/music/news/705565
+
+#五百城茉央 #乃木坂46
+
