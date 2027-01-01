@@ -432,6 +432,21 @@
     "detected_at": "2026-12-28T09:45:00+09:00"
   },
   {
+    "date": "2027-01-01",
+    "category": "WEB・配信",
+    "title": "乃木坂配信中「【楽屋わちゃわちゃ】乃木坂工事中の2026年ラスト収録日に密着！」",
+    "detail": "五百城茉央が出演。配信中で公開",
+    "home_detail": "五百城茉央",
+    "url": "https://youtu.be/VQ9ms1OBpEY",
+    "publisher": "乃木坂配信中",
+    "status": "乃木坂46公式ニュース（2027-01-01）で配信中で公開を確認。五百城茉央の出演はユーザー確認済み",
+    "link_status": "公式YouTube個別動画",
+    "auto_added": true,
+    "template": "media",
+    "breaking": false,
+    "detected_at": "2027-01-01T16:01:00+09:00"
+  },
+  {
     "date": "2026-12-31",
     "category": "楽曲披露",
     "title": "NHK総合「第77回NHK紅白歌合戦」",
