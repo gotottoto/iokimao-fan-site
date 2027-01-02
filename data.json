@@ -3701,20 +3701,6 @@
     "detected_at": "2025-06-28T00:00:00+09:00"
   },
   {
-    "date": "2025-06-13",
-    "category": "テレビ",
-    "title": "テレビ東京系「東京パソコンクラブ」",
-    "detail": "26:00–26:30。ゲスト出演",
-    "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202506/28580_202506132600.html",
-    "publisher": "テレビ東京",
-    "status": "公式スケジュール・番組情報で確認",
-    "link_status": "番組公式個別ページ",
-    "auto_added": true,
-    "template": "media",
-    "breaking": false,
-    "detected_at": "2025-06-13T00:00:00+09:00"
-  },
-  {
     "date": "2025-06-12",
     "category": "ニュース",
     "news_category": "ミーグリ",
@@ -3791,20 +3777,6 @@
     "template": "news",
     "breaking": false,
     "detected_at": "2025-05-15T00:00:00+09:00"
-  },
-  {
-    "date": "2025-05-09",
-    "category": "テレビ",
-    "title": "テレビ東京系「東京パソコンクラブ」",
-    "detail": "26:00–26:30。ゲスト出演。後半にモンハンで参戦",
-    "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202505/28580_202505092600.html",
-    "publisher": "テレビ東京",
-    "status": "公式スケジュール・番組情報で確認",
-    "link_status": "番組公式個別ページ",
-    "auto_added": true,
-    "template": "media",
-    "breaking": false,
-    "detected_at": "2025-05-09T00:00:00+09:00"
   },
   {
     "date": "2025-05-06",
