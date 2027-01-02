@@ -110,25 +110,12 @@ footer{padding:22px 4%;font-size:10px;line-height:1.8}
 <a class="video-card" href="https://youtu.be/yldoMWImFFM" target="_blank" rel="noopener noreferrer"><div class="thumb"><img src="https://i.ytimg.com/vi/yldoMWImFFM/hqdefault.jpg" alt="乃木坂46 5期生 Background Story Part2 サムネイル" loading="lazy"><span class="play">▶</span><span class="tag">乃木坂配信中</span></div><div class="video-info"><small>2022年2月18日公開</small><h3>乃木坂46 5期生 Background Story Part2</h3><p>冨里奈央・奥田いろは・中西アルノ・五百城茉央のドキュメンタリー映像。</p><span class="watch">乃木坂配信中で見る ↗</span></div></a>
 <a class="video-card" href="https://youtu.be/09pqnQ2bNCg" target="_blank" rel="noopener noreferrer"><div class="thumb"><img src="https://i.ytimg.com/vi/09pqnQ2bNCg/hqdefault.jpg" alt="乃木坂46 5期生 五百城茉央 お披露目動画サムネイル" loading="lazy"><span class="play">▶</span><span class="tag">5期生お披露目</span></div><div class="video-info"><small>2022年2月9日公開</small><h3>乃木坂46 5期生「五百城 茉央」</h3><p>五百城茉央の5期生お披露目動画。乃木坂46公式の5期生お披露目特設ページにも掲載。</p><span class="watch">乃木坂配信中で見る ↗</span></div></a>
 </div>
-<div id="haishinchu-pager" style="display:flex;gap:8px;justify-content:center;align-items:center;margin:24px 0;flex-wrap:wrap"></div>
 </section></main>
 <script>
-(function(){var cards=[].slice.call(document.querySelectorAll('#haishinchu-grid .video-card'));var per=20,page=1,filtered=cards;
-var pager=document.getElementById('haishinchu-pager'),search=document.getElementById('haishinchu-search');
-function render(){var pages=Math.max(1,Math.ceil(filtered.length/per));if(page>pages)page=pages;
-cards.forEach(function(c){c.style.display='none'});
-filtered.slice((page-1)*per,page*per).forEach(function(c){c.style.display=''});
-pager.innerHTML='';
-function btn(label,p,disabled){var b=document.createElement('button');b.textContent=label;b.disabled=disabled;
-b.style.cssText='padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:'+(p===page&&label==String(p)?'#dff3fa':'#fff')+';color:var(--ink);cursor:pointer;font-size:13px';
-b.onclick=function(){page=p;render();window.scrollTo({top:0,behavior:'smooth'})};pager.appendChild(b)}
-btn('前へ',page-1,page<=1);
-for(var i=1;i<=pages;i++)btn(String(i),i,false);
-btn('次へ',page+1,page>=pages);
-var info=document.createElement('span');info.textContent=filtered.length+'件';info.style.cssText='font-size:12px;color:var(--muted)';pager.appendChild(info);}
+(function(){var cards=[].slice.call(document.querySelectorAll('#haishinchu-grid .video-card'));
+var search=document.getElementById('haishinchu-search');
 search.addEventListener('input',function(){var q=search.value.trim().toLowerCase();
-filtered=cards.filter(function(c){return !q||c.textContent.toLowerCase().indexOf(q)>=0});page=1;render()});
-render()})();
+cards.forEach(function(c){c.style.display=(!q||c.textContent.toLowerCase().indexOf(q)>=0)?'':'none'})});})();
 </script><footer><div>MAO IOKI · UNOFFICIAL FAN SITE<br>Turquoise × Blue</div><div>非公式ファンサイトです。公式映像の権利は各権利者に帰属します。</div></footer></div><button id="back-to-top" type="button" aria-label="ページの一番上に戻る" title="一番上に戻る">↑</button>
 <script>
 (function(){
@@ -145,7 +132,7 @@ render()})();
 /* NEWS-UI-UNIFY: 件数表示をNEWSと同じ形にする */
 (function(){var hero=document.querySelector('.hero');if(!hero||document.querySelector('#news-count'))return;
 var c=document.createElement('p');c.className='notice';c.id='news-count';
-c.textContent='全'+document.querySelectorAll('.video-card').length+'件（新しい順・20件ごとに表示）';
+c.textContent='全'+document.querySelectorAll('.video-card').length+'件（新しい順）';
 hero.insertAdjacentElement('afterend',c);})();
 </script>
 <style id="news-ui-final-v2">
